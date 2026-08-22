@@ -1,0 +1,10 @@
+{
+  "name": "Durgi Millets - Pure & Sprouted Health Mix, Grains & Bars",
+  "description": "Official storefront for Durgi Millets & Durgi Foods. Shop 100% natural unpolished millets, sprouted multi-millet malt, nutri millet energy bars, and festive gift packs with direct WhatsApp ordering and fast delivery.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
